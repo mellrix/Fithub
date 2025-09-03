@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+staticfiles/
+media/
+.env
+.env.*
+.env.local
+
+# SQLite
+*.sqlite3
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build outputs
+build/
+dist/
+**/build/
+**/dist/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Coverage/Test
+htmlcov/
+.coverage*
+.pytest_cache/
+
+# Misc
+*.bak
+*.swp
+*.tmp
+
+# React test app build
+/test/build/
